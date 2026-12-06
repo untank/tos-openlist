@@ -1,7 +1,7 @@
 # OpenList for TOS 7 · Docker application
 
 TOS 7 Docker application package for [OpenList](https://github.com/OpenListTeam/OpenList)
-(package version `4.2.10-1`). App Center installs it through DockerEngine and
+(package version `4.2.10-2`). App Center installs it through DockerEngine and
 runs the upstream `openlistteam/openlist:v4.2.10` image.
 
 OpenList is a multi-storage file listing and sharing program (an actively
