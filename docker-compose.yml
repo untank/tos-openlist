@@ -1,0 +1,23 @@
+services:
+  openlist:
+    image: openlistteam/openlist:v4.2.10
+    container_name: openlist
+    restart: unless-stopped
+    ports:
+      - "18090:5244"
+    user: "1001:1001"
+    environment:
+      - "TZ=Asia/Shanghai"
+    volumes:
+      - "/Volume1/DockerAppData/openlist/data:/opt/openlist/data"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:5244/ || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+x-app-meta:
+  web:
+    port: 18090
+    protocol: http

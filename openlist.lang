@@ -1,0 +1,207 @@
+[zh-cn]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList 是一个支持多存储的文件列表与分享程序（AList 的社区活跃分支）。它可以挂载本地/NAS 目录以及多种云盘，在浏览器中浏览、上传、下载、预览和分享文件，并提供 WebDAV、离线下载、多用户与权限管理。单容器运行，数据保存在应用数据目录。"
+release_note = "首个版本：基于 Docker Hub 官方镜像 openlistteam/openlist:v4.2.10，以非 root（UID/GID 1001）单容器运行。支持多存储挂载、WebDAV、文件预览与分享、离线下载和多用户权限；数据保存在 DockerAppData/openlist/data。首次打开会进入安装向导创建管理员账号。"
+important = "AGPL-3.0，源码：https://github.com/OpenListTeam/OpenList。 需要 DockerEngine（缺失时应用中心会自动安装）。首次打开会进入安装向导，请创建管理员账号并设置强密码；数据保存在 DockerAppData/openlist/data，目录需对 UID/GID 1001 可写。界面为纯 HTTP，暴露公网前请配置带 TLS 的反向代理。"
+
+[zh-hk]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList 是一个支持多存储的文件列表与分享程序（AList 的社区活跃分支）。它可以挂载本地/NAS 目录以及多种云盘，在浏览器中浏览、上传、下载、预览和分享文件，并提供 WebDAV、离线下载、多用户与权限管理。单容器运行，数据保存在应用数据目录。"
+release_note = "首个版本：基于 Docker Hub 官方镜像 openlistteam/openlist:v4.2.10，以非 root（UID/GID 1001）单容器运行。支持多存储挂载、WebDAV、文件预览与分享、离线下载和多用户权限；数据保存在 DockerAppData/openlist/data。首次打开会进入安装向导创建管理员账号。"
+important = "AGPL-3.0，源码：https://github.com/OpenListTeam/OpenList。 需要 DockerEngine（缺失时应用中心会自动安装）。首次打开会进入安装向导，请创建管理员账号并设置强密码；数据保存在 DockerAppData/openlist/data，目录需对 UID/GID 1001 可写。界面为纯 HTTP，暴露公网前请配置带 TLS 的反向代理。"
+
+[en-us]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[ko-kr]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[ja-jp]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[de-de]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[fr-fr]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[it-it]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[es-es]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[hu-hu]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[pl-pl]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[tr-tr]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[ru-ru]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[pt-pt]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[cs-cz]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[da-dk]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[nl-nl]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[nb-no]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[sv-se]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[el-gr]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[ro-ro]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[th-th]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[vi-vn]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[id-id]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[ar-sa]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
+
+[he-il]
+name = "OpenList"
+auth = "Lesmor"
+version = "4.2.10-1"
+descript = "OpenList is a file listing and sharing program with multi-storage support (an actively maintained community fork of AList). It mounts local/NAS folders and many cloud drives, lets you browse, upload, download, preview and share files in the browser, and provides WebDAV, offline downloads, multi-user and permission management. It runs as a single container, with data stored in the application data directory."
+release_note = "First release: based on the official Docker Hub image openlistteam/openlist:v4.2.10, running as a single non-root container (UID/GID 1001). Supports multi-storage mounts, WebDAV, file preview and sharing, offline downloads, and multi-user permissions; data is stored in DockerAppData/openlist/data. The first visit opens a setup wizard to create the administrator account."
+important = "AGPL-3.0 source: https://github.com/OpenListTeam/OpenList. DockerEngine is required (App Center installs it automatically if missing). The first visit opens a setup wizard; create the administrator account with a strong password. Data is stored in DockerAppData/openlist/data and the directory must be writable by UID/GID 1001. The UI is plain HTTP; use a TLS-terminating reverse proxy before exposing it to the internet."
